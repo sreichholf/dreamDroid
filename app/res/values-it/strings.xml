@@ -1,23 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+
     <string name="description">Descrizione</string>
     <string name="title">Titolo</string>
     <string name="app_name_release">DreamDroid</string>
+    <string name="app_name_debug">dreamDroid DBG</string>
+
+    <string-array name="servicelist_dedicated">
+        <item>Bouquet</item>
+        <item>Provider</item>
+        <item>Tutti i servizi</item>
+    </string-array>
+
     <string name="timer">Timer</string>
     <string name="service">Servizio</string>
     <string name="afterevent">Dopo l\'evento</string>
     <string name="location">Posizione</string>
+
     <string-array name="afterevents">
-        <item>Nessuna</item>
-        <item>In attesa</item>
+        <item>Non fare nulla</item>
+        <item>Standby</item>
         <item>Spegnimento</item>
-        <item>Automatica</item>
+        <item>Spegnimento automatico</item>
     </string-array>
+
+    <string name="vps">VPS</string>
+    <string name="vps_note">Richiede VPS abilitato nelle impostazioni VPS del ricevitore.</string>
+    <string name="vps_date">Data VPS</string>
+    <string name="vps_time">Ora VPS</string>
+
     <string name="begin_time">Ora inizio</string>
     <string name="repeatings">Ripetizioni</string>
     <string name="end_time">Ora fine</string>
+    <string name="time">Ora</string>
     <string name="services">Servizi</string>
-    <string name="movies">Film</string>
+    <string name="movies">Registrazioni</string>
     <string name="device_info">Informazioni dispositivo</string>
     <string name="send_message">Invia messaggio</string>
     <string name="save">Salva</string>
@@ -28,22 +45,46 @@
     <string name="edit">Modifica</string>
     <string name="delete">Elimina</string>
     <string name="epg">Guida programmi</string>
+    <string name="epg_list">Elenco EPG</string>
+    <string name="epg_prime">Prima serata</string>
+    <string name="epg_timeline">Timeline</string>
+    <string name="epg_at_this_time">A quest\'ora</string>
+    <string name="multiepg">MultiEPG</string>
+    <string name="multiepg_now">Adesso</string>
+    <string name="previous_day">Giorno precedente</string>
+    <string name="next_day">Giorno successivo</string>
+    <string name="multiepg_today">Oggi</string>
+    <string name="multiepg_empty">Nessun dato EPG per questa finestra del bouquet.</string>
+    <string name="multiepg_no_information">Nessuna informazione</string>
+    <string name="multiepg_timer_record">Timer di registrazione</string>
+    <string name="multiepg_timer_zap">Timer di cambio canale</string>
+    <string name="multiepg_zoom">Intervallo visibile</string>
+    <string name="multiepg_zoom_hours">%1$dh</string>
+    <string name="multiepg_text_size">Dimensione testo MultiEPG</string>
+    <string name="multiepg_text_size_long">Titoli dei programmi e nomi dei canali nella griglia MultiEPG</string>
+    <string name="multiepg_text_size_compact">Compatta</string>
+    <string name="multiepg_text_size_comfortable">Comoda</string>
     <string name="ssl_enabled">https</string>
+    <string name="ssid">Nome Wi-Fi</string>
     <string name="port">Porta</string>
     <string name="live">Live</string>
     <string name="port_stream_live">Porta (live)</string>
-    <string name="port_stream_file">Porta (film)</string>
+    <string name="port_stream_file">Porta (registrazioni)</string>
     <string name="settings">Impostazioni</string>
     <string name="host_long">Nome host o IP</string>
     <string name="close">Chiudi</string>
     <string name="minutes_short">min.</string>
     <string name="user">Utente</string>
     <string name="pass">Password</string>
-    <string name="saving">Salvataggio in corso. Attendere…</string>
-    <string name="deleting">Eliminazione in corso. Attendere…</string>
+    <string name="show_password">Mostra password</string>
+    <string name="hide_password">Nascondi password</string>
+    <string name="saving">Salvataggio in corso. Attendi…</string>
+    <string name="deleting">Eliminazione in corso. Attendi…</string>
     <string name="delete_confirm">Eliminare davvero\?</string>
     <string name="set_timer">Imposta timer</string>
     <string name="reload">Ricarica</string>
+    <string name="recheck">Ricontrolla</string>
+
     <string-array name="weekdays_short">
         <item>Lun</item>
         <item>Mar</item>
@@ -62,9 +103,10 @@
         <item>Sabato</item>
         <item>Domenica</item>
     </string-array>
+
     <string name="none">Nessuna</string>
     <string name="choose_days">Scegli i giorni</string>
-    <string name="mo_to_fr">Lunedì &lt;&gt; Venerdì</string>
+    <string name="mo_to_fr">Da lunedì a venerdì</string>
     <string name="daily">Giornaliero</string>
     <string name="new_timer">Nuovo timer</string>
     <string name="gui_version">Versione GUI</string>
@@ -82,24 +124,41 @@
     <string name="message_text_hint">Inserisci testo messaggio</string>
     <string name="send">Invia</string>
     <string name="type">Tipo</string>
+
     <string-array name="message_types">
         <item>Sì/No</item>
         <item>Attenzione</item>
         <item>Info</item>
         <item>Errore</item>
     </string-array>
+
     <string name="virtual_remote">Telecomando virtuale</string>
-    <string name="login">Login</string>
+    <string name="login">Accesso</string>
+    <string name="defaultOnNoWifi">È il profilo predefinito senza Wi-Fi</string>
     <string name="login_enabled">Abilita accesso</string>
-    <string name="current_service">Attuale</string>
+    <string name="current_service">Adesso</string>
     <string name="provider">Provider</string>
-    <string name="now">Ora</string>
+    <string name="now">Adesso</string>
     <string name="next">Successivo</string>
     <string name="epg_search">Ricerca EPG</string>
     <string name="epg_search_hint">Cerca EPG</string>
+    <string name="epg_search_cached_hint">Risultati offline: la ricerca copre solo i bouquet aperti su questo dispositivo.</string>
+    <string name="epg_search_no_cached_match">Nessuna corrispondenza nei bouquet aperti su questo dispositivo.</string>
+    <string name="epg_search_recent">Ricerche recenti</string>
+    <string name="epg_search_recent_remove">Rimuovi dalle ricerche recenti</string>
+    <string name="epg_search_prompt">Cerca titoli dei programmi. I risultati compaiono mentre scrivi.</string>
+    <string name="epg_search_back">Indietro</string>
+    <string name="today">Oggi</string>
+    <string name="tomorrow">Domani</string>
+    <string name="remote_widget_config_title_style">Seleziona stile del telecomando</string>
+    <string name="remote_widget_config_title_profile">Seleziona profilo da usare nel widget</string>
     <string name="standard">Standard (completo)</string>
-    <string name="quickzap">Cambio veloce (semplice)</string>
+    <string name="quickzap">Zap veloce (semplice)</string>
     <string name="no_epg_available">Attualmente non ci sono informazioni EPG disponibili per questo canale!</string>
+    <string name="movie_detail_pane_empty">Scegli Info su una registrazione per vederne qui i dettagli</string>
+    <string name="epg_detail_pane_empty">Scegli un evento per vederne qui i dettagli</string>
+    <string name="channel_epg_open">Mostra EPG del canale</string>
+    <string name="timer_detail_pane_empty">Scegli un timer per modificarlo qui</string>
     <string name="ok">OK</string>
     <string name="activate">Attiva</string>
     <string name="confirm_delete_profile">Vuoi davvero eliminare questo profilo\?</string>
@@ -107,6 +166,13 @@
     <string name="profile_not_activated">Errore attivazione profilo</string>
     <string name="profile_deleted">Profilo eliminato</string>
     <string name="profile">Profilo</string>
+    <string name="auto_switch_profile_wifi_based">Profilo automatico</string>
+    <string name="auto_switch_profile_wifi_based_long">Cambia automaticamente il profilo in base alla connessione Wi-Fi</string>
+    <string name="reset_cache">Reimposta cache</string>
+    <string name="reset_cache_long">Cancella la cache offline per questo profilo o per tutti i profili</string>
+    <string name="reset_cache_current">Profilo attuale</string>
+    <string name="reset_cache_all">Tutti i profili</string>
+    <string name="reset_cache_done">Cache reimpostata</string>
     <string name="profile_name">Nome profilo</string>
     <string name="profile_updated">Profilo aggiornato</string>
     <string name="profile_added">Profilo aggiunto</string>
@@ -116,22 +182,37 @@
     <string name="screenshot">Screenshot</string>
     <string name="host_empty">Il nome host non può essere vuoto!</string>
     <string name="standby">Standby</string>
-    <string name="restart_gui">Riavvia GUI</string>
-    <string name="reboot">Riavvia</string>
-    <string name="shutdown">Spegni</string>
+    <string name="restart_gui">Riavvio grafica</string>
+    <string name="reboot">Riavvio completo</string>
+    <string name="shutdown">Spegni ricevitore</string>
     <string name="powercontrol">Controllo alimentazione</string>
     <string name="choose_tags">Scegli tag</string>
     <string name="bouquet_overview">Panoramica bouquet</string>
+    <string name="previous_bouquet">Bouquet precedente</string>
+    <string name="next_bouquet">Bouquet successivo</string>
     <string name="set_default">Imposta come predefinito</string>
-    <string name="default_bouquet_set_to">Bouquet predefinito impostato su:</string>
+    <string name="default_bouquet_set_to">Bouquet predefinito impostato su: </string>
     <string name="default_bouquet_not_set">Impossibile impostare il bouquet predefinito!</string>
     <string name="loading">Caricamento in corso…</string>
     <string name="about">Informazioni</string>
     <string name="changelog">Registro modifiche</string>
+    <string name="license_gplv3">Licenza:\nDreamDroid è un software gratuito!\nLicenza GNU General Public License 3 https://www.gnu.org/licenses/gpl-3.0.html</string>
     <string name="source_code_link">Codice sorgente disponibile su: http://github.com/sreichholf/dreamDroid</string>
     <string name="connection">Connessione</string>
     <string name="not_available">Non disponibile</string>
     <string name="checking">controllo in corso…</string>
+    <string name="checking_connection">Controllo connessione…</string>
+    <string name="session_online">Online</string>
+    <string name="session_offline">Offline</string>
+    <string name="session_checking">Controllo</string>
+    <string name="session_needs_receiver">Serve il ricevitore</string>
+    <string name="session_needs_receiver_long">Connettiti al ricevitore per usare questa funzione.</string>
+    <string name="tv_hub_live">TV in diretta</string>
+    <string name="tv_hub_guide">Guida</string>
+    <string name="tv_hub_recordings">Registrazioni</string>
+    <string name="tv_hub_timers">Timer</string>
+    <string name="tv_hub_no_bouquets">Nessun bouquet TV su questo ricevitore.</string>
+    <string name="tv_hub_continue_watching">Continua a guardare</string>
     <string name="error">ERRORE!</string>
     <string name="version_too_low">Versione &lt; 1.6.5</string>
     <string name="connection_error">Errore connessione</string>
@@ -139,37 +220,45 @@
     <string name="illegal_host">Host non valido</string>
     <string name="edit_timer">Modifica timer</string>
     <string name="cleaning_timerlist">Pulizia elenco timer</string>
-    <string name="cleanup">Pulisci</string>
+    <string name="cleanup">Pulizia</string>
     <string name="in_standby">Dispositivo in modalità standby</string>
     <string name="is_running">Dispositivo in funzione</string>
-    <string name="stream">Trasmetti qui</string>
-    <string name="stream_host_long">Host/IP per la trasmissione (opzionale)</string>
-    <string name="stream_current">Trasmissione attuale</string>
+    <string name="stream">Stream</string>
+    <string name="stream_host_long">Host/IP per lo streaming (opzionale)</string>
+    <string name="stream_current">Stream attuale</string>
     <string name="similar">Simile</string>
+
     <string-array name="timer_state">
-        <item>attendere...</item>
-        <item>preparazione...</item>
-        <item>esecuzione...</item>
-        <item>fine</item>
+        <item>in attesa…</item>
+        <item>preparato…</item>
+        <item>attivo…</item>
+        <item>terminato</item>
         <item>disabilitato</item>
     </string-array>
     <string-array name="timer_action">
         <item>registrazione</item>
-        <item>sintonia</item>
+        <item>zap</item>
     </string-array>
+
     <string name="sleeptimer">Timer spegnimento</string>
-    <string name="enable_volume_control">Controllo volume</string>
+    <string name="enable_volume_control">Abilita controllo volume</string>
     <string name="enable_volume_control_long">Abilita il controllo volume diretto usando i tasti fisici +/-</string>
     <string name="download">Scarica</string>
     <string name="profiles">Profili</string>
-    <string name="enable_instant_zap">Cambio istantaneo</string>
-    <string name="enable_instant_zap_long">Cambio istantaneo quando si tocca brevemente un servizio</string>
+    <string name="enable_instant_zap">Zap istantaneo</string>
+    <string name="enable_instant_zap_long">Zap istantaneo toccando brevemente un servizio</string>
+    <string name="show_now_playing_strip">Barra In onda</string>
+    <string name="show_now_playing_strip_long">Mostra cosa è in onda sul ricevitore in TV e registrazioni</string>
     <string name="simple_remote">Telecomando semplice</string>
+    <string name="vps_enabled">VPS per i timer</string>
+    <string name="vps_enabled_summary">Usa il plugin VPS del ricevitore per i timer.</string>
+    <string name="vps_default">VPS predefinito per nuovi timer</string>
+    <string name="vps_default_hint">Usato se il ricevitore ha il plugin VPS.</string>
     <string name="screenshot_saved">Screenshot salvato in \'%s\'</string>
     <string name="imdb">IMDb</string>
-    <string name="missing_stream_player">Nessun lettore per la trasmissione video è installato su questo dispositivo!</string>
+    <string name="missing_stream_player">Nessun lettore per stream video installato su questo dispositivo!</string>
     <string name="edit_profile">Modifica profilo</string>
-    <string name="mobile_imdb">Versione mobile di imdb.com</string>
+    <string name="mobile_imdb">Usa versione mobile di imdb.com</string>
     <string name="mobile_imdb_long">Usa m.imdb.com invece di www.imdb.com</string>
     <string name="searching">Ricerca in corso…</string>
     <string name="searching_known_devices">Ricerca di Dreambox nella tua rete locale. Questo potrebbe richiedere alcuni minuti…</string>
@@ -180,93 +269,178 @@
     <string name="enabled">Abilitato</string>
     <string name="signal_meter">Misuratore segnale</string>
     <string name="accoustic_feedback">Segnale acustico</string>
-    <string name="leave_confirm">Uscire?</string>
+    <string name="leave_confirm">Uscire davvero?</string>
     <string name="leave_confirm_long">Vuoi davvero uscire da dreamDroid\?</string>
     <string name="sent_as">Inviato come %s</string>
     <string name="watch_on_dream">Guarda su Dreambox</string>
     <string name="sent_from_dreamdroid">Inviato da dreamDroid su %s</string>
+    <string name="open_dreamdroid">Apri dreamDroid</string>
     <string name="no_profile_available">Nessun profilo di connessione trovato! Configura almeno un profilo usando l\'applicazione principale!</string>
+    <string name="no_profile_title">Nessun profilo di connessione</string>
+    <string name="no_profile_body">Aggiungi un profilo per connetterti al ricevitore.</string>
     <string name="confirm_app_close">Conferma prima di uscire dall\'app</string>
-    <string name="confirm_app_close_long">Chiedi conferma prima che l\'app venga chiusa quando premi indietro</string>
+    <string name="confirm_app_close_long">Chiedi conferma prima che l\'app venga chiusa premendo «indietro»</string>
+    <string name="play_button_as_play_pause">Tasto Play come Play/Pausa</string>
+    <string name="play_button_as_play_pause_long">Usa il tasto Play come Play/Pausa nel widget e nel telecomando dell\'app</string>
     <string name="appearance">Aspetto</string>
     <string name="usability">Usabilità</string>
-    <string name="use_picons">Picon</string>
-    <string name="use_picons_long">Abilita l\'uso dei picon in determinate aree. Richiede picon in /{ExternalStorageDir}/dreamDroid/picons</string>
-    <string name="sync_picons">Sincronizzazione picon</string>
-    <string name="sync_picons_long">Sincronizza subito i picon in /{ExternalStorageDir}/dreamDroid/picons usando il profilo di connessione attualmente configurato</string>
+    <string name="start_screen">Schermata iniziale</string>
+    <string name="start_screen_long">Schermata mostrata all\'apertura dell\'app (destinazioni del menu principale)</string>
+    <string name="preferred_audio_language">Lingua audio preferita</string>
+    <string name="preferred_audio_language_long">Inserisci un codice lingua o parte del nome (ad esempio it, ita o Italiano). Il lettore integrato usa l\'impostazione predefinita dello stream se non c\'è corrispondenza; lascia vuoto per usare sempre quella dello stream.</string>
+    <string name="audio_language_default">Usa predefinito dello stream</string>
+    <string name="auto_start_last_stream">Avvia ultimo canale live</string>
+    <string name="auto_start_last_stream_long">Avvia l\'ultimo canale live guardato all\'apertura dell\'app</string>
+    <string name="use_picons">Usa picon</string>
+    <string name="use_picons_long">Abilita l\'uso dei picon in determinate aree.\nRichiede picon nella memoria dell\'app (picons/)</string>
+    <string name="sync_picons">Sincronizza picon</string>
+    <string name="sync_picons_long">Sincronizza i picon nella memoria dell\'app usando il profilo di connessione attualmente configurato</string>
     <string name="sync_picons_path">Percorso remoto picon</string>
     <string name="sync_picons_path_long">Percorso dei picon sul tuo Dreambox</string>
     <string name="connecting">Connessione in corso</string>
     <string name="connected">Connesso</string>
     <string name="getting_list_of_files">Recupero elenco file</string>
     <string name="picon_sync_finished">%s picon scaricati correttamente</string>
+    <string name="picon_sync_partial">Scaricati %1$s picon su %2$s</string>
+    <string name="picon_sync_failed">Nessun picon scaricato</string>
+    <string name="picon_sync_foreground_failed">Impossibile avviare la sincronizzazione picon in background</string>
     <string name="drawer_open">Apri il menu di navigazione</string>
     <string name="enable_animations_long">Abilita le animazioni aggiuntive</string>
-    <string name="enable_animations">Animazioni</string>
+    <string name="enable_animations">Abilita animazioni</string>
     <string name="use_name_as_picon_filename_long">Usa nome servizio come nome file per picon</string>
     <string name="use_name_as_picon_filename">Picon per nome servizio</string>
+    <string name="picons_online_use_name">Usa nome servizio per picon online</string>
+    <string name="picons_online_use_name_summary">Richiede i picon online per nome servizio invece che per riferimento servizio.</string>
+    <string name="picons_offline_global_hint">I picon sincronizzati (offline) e la sincronizzazione stessa usano le impostazioni picon globali.</string>
+    <string name="picons_profiles_hint">I profili scelgono se usare i picon online e come sono denominati.</string>
     <string name="picons">Picon</string>
     <string name="developer_settings">Impostazioni sviluppatore</string>
-    <string name="dump_xml">Scarica contenuto XML</string>
-    <string name="dump_xml_long">Scarica il contenuto xml nella memoria esterna</string>
+    <string name="dump_xml">Esporta contenuto XML</string>
+    <string name="dump_xml_long">Esporta il contenuto xml nella cache dell\'app</string>
     <string name="enable">Abilita</string>
     <string name="epg_sync">Sincronizzazione EPG in corso</string>
 
-    <string name="reset_default">Ripristina predefinito</string>
-    <string name="max_grid_cols">Colonne elenco servizi</string>
+    <string name="reset_default">Reimposta predefinito</string>
+    <string name="max_grid_cols">Max. colonne elenco servizi</string>
     <string name="max_grid_cols_long">Numero massimo di colonne nell\'elenco servizi</string>
-    <string name="default_to_full_vrm_long">Usa la disposizione semplice come predefinita</string>
-    <string name="default_to_full_vrm">Telecomando predefinito</string>
+    <string name="default_to_full_vrm_long">Usa il telecomando virtuale semplice come predefinito</string>
+    <string name="default_to_full_vrm">Telecomando semplice predefinito</string>
     <string name="share">Condividi</string>
     <string name="host_not_found">Host non trovato</string>
     <string name="auth_error">Autorizzazione fallita (controlla utente/password)</string>
+    <string name="ip_rejected_error">Il ricevitore rifiuta le connessioni dall\'esterno della sua rete senza login. Attiva l\'autenticazione nelle impostazioni di OpenWebif, poi inserisci utente e password in questo profilo.</string>
     <string name="developer_settings_enable">Abilita impostazioni sviluppatore</string>
+    <string name="multiepg_sync_test_no_bouquet">Imposta prima un bouquet TV predefinito nel profilo</string>
     <string name="use_fake_picon">Usa un picon falso</string>
-    <string name="use_fake_picon_long">Usa un falso picon (picon_default.png) per evitare problemi di copyright sugli screenshot</string>
+    <string name="use_fake_picon_long">Usa un picon falso (picon_default.png) per evitare problemi di copyright sugli screenshot</string>
     <string name="host_unreach">Impossibile connettersi all\'host</string>
-    <string name="app_name_debug">DBG dreamDroid</string>
-    <string name="ssid">Nome Wi-Fi</string>
-    <string name="defaultOnNoWifi">È il profilo predefinito senza Wi-Fi</string>
-    <string name="remote_widget_config_title_style">Seleziona lo stile del telecomando</string>
-    <string name="remote_widget_config_title_profile">Seleziona il profilo da usare nel widget</string>
-    <string name="auto_switch_profile_wifi_based">Profilo automatico</string>
-    <string name="auto_switch_profile_wifi_based_long">Cambia automaticamente il profilo in base alla connessione Wi-Fi</string>
-    <string name="license_gplv3">Licenza:
-\nDreamdroid è un software gratuito.
-\nLicenza GNU General Public License 3 https://www.gnu.org/licenses/gpl-3.0.html</string>
-    <string name="play_button_as_play_pause_long">Usa il tasto Play come Play/Pausa nel widget e nel telecomando dell\'app</string>
-    <string name="play_button_as_play_pause">Tasto Play come Play/Pausa</string>
     <string name="next_event">Evento successivo</string>
-    <string name="encoder_path">Percorso trasmissione</string>
+    <string name="stream_mode">Modalità stream</string>
+    <string name="stream_mode_direct">Diretta</string>
+    <string name="stream_mode_encoder">Encoder Dreambox (RTSP)</string>
+    <string name="stream_mode_transcoding">Transcodifica (HTTP)</string>
+    <string name="transcode_port">Porta transcodifica</string>
+    <string name="zap_and_stream">Zap e stream</string>
+    <string name="zap_and_stream_summary">Sintonizza il ricevitore su questo servizio prima della riproduzione. Un box con un solo tuner può trasmettere in streaming solo un servizio del transponder attuale, e cambia anche il canale sulla TV.</string>
+    <string name="encoder_path">Percorso stream</string>
     <string name="audio_bitrate">Bitrate audio</string>
     <string name="video_bitrate">Bitrate video</string>
-    <string name="encoder_port">Porta trasmissione</string>
+    <string name="encoder_port">Porta stream</string>
     <string name="tools">Strumenti</string>
     <string name="picon_sync_started">Sincronizzazione picon avviata. Vedi area di notifica per i dettagli.</string>
     <string name="picon_sync_running">C\'è ancora un\'altra sincronizzazione picon in esecuzione!</string>
-    <string name="streaming">Trasmissione in corso</string>
+    <string name="streaming">Streaming</string>
     <string name="integrated_video_player">Lettore video integrato</string>
     <string name="integrated_video_player_long">Usa il lettore video integrato durante la riproduzione</string>
     <string name="playback_failed">Riproduzione fallita!</string>
+    <string-array name="theme_option_entries">
+        <item>Chiaro</item>
+        <item>Scuro</item>
+        <item>Segui il sistema</item>
+    </string-array>
     <string name="theme">Tema chiaro/scuro</string>
     <string name="theme_long">Tema chiaro/scuro</string>
+    <string-array name="hw_accel_entries">
+        <item>Disabilitata</item>
+        <item>Auto</item>
+        <item>Forzata</item>
+    </string-array>
     <string name="video_use_hw_accel">Accelerazione hardware</string>
     <string name="use_hw_accel">Decodifica accelerata</string>
     <string name="use_hw_accel_long">Usa l\'accelerazione hardware per la decodifica video (%s)</string>
     <string name="video_player">Lettore video</string>
+    <string-array name="stream_buffer_entries">
+        <item>1 secondo</item>
+        <item>2 secondi</item>
+        <item>3 secondi</item>
+        <item>5 secondi</item>
+    </string-array>
+    <string-array name="player_engine_entries">
+        <item>VLC</item>
+        <item>Media3 (decoder del dispositivo)</item>
+    </string-array>
+    <string name="player_engine">Motore lettore</string>
+    <string name="player_engine_media3_missing">Non supportato su questo dispositivo: %s. Questi canali vengono riprodotti con VLC.</string>
+    <string name="player_fell_back_to_vlc">Media3 non riesce a riprodurre questo stream, uso VLC</string>
+    <string name="player_software_decoding">Nessuna immagine dal decoder hardware, passo alla decodifica software</string>
+    <string name="player_back">Indietro</string>
+    <string name="player_picture_in_picture">Picture in picture</string>
+    <string name="track_off">Disattivato</string>
+    <string name="stream_buffer">Buffer stream</string>
+    <string name="stream_buffer_long">Aumentalo se lo stream si blocca o scatta (%s)</string>
+    <string name="external_player">Lettore esterno</string>
+    <string name="external_player_long">%s. Se la TV live non parte, imposta la modalità stream del profilo su Transcodifica.</string>
+    <string name="external_player_ask">Chiedi ogni volta</string>
     <string name="video_enable_gestures_long">Abilita i gesti per il controllo di volume e luminosità</string>
-    <string name="video_enable_gestures">Gesti</string>
+    <string name="video_enable_gestures">Abilita gesti</string>
     <string name="online_picons">Usa picon online</string>
     <string name="online_picons_long">Non usare picon sincronizzati ma caricali direttamente tramite http(s). Può causare traffico considerevole!</string>
     <string name="audio_tracks">Tracce audio</string>
     <string name="subtitles">Sottotitoli</string>
     <string name="no_tracks">Nessuna traccia disponibile!</string>
+    <string name="sleep_timer_off">Disattivato</string>
+    <string name="sleep_timer_minutes">%1$d min.</string>
+    <string name="sleep_timer_left">Timer spegnimento: %1$d min. rimanenti</string>
+    <string name="sleep_timer_set">Il lettore si chiude tra %1$d min.</string>
+    <string name="sleep_timer_cancelled">Timer spegnimento disattivato</string>
+    <string name="sleep_timer_extend">+%1$d min.</string>
+    <string name="sleep_timer_closing">Chiusura del lettore tra %1$d s</string>
+    <string name="play">Riproduci</string>
+    <string name="pause">Pausa</string>
+    <string name="rewind">Riavvolgi</string>
+    <string name="forward">Avanti veloce</string>
+    <string name="info">Info</string>
+    <string name="seek">Vai a</string>
     <string name="backup">Backup</string>
+    <string name="backup_restore">Backup e ripristino</string>
     <string name="backup_current_profile">Attuale</string>
     <string name="backup_export">Esporta</string>
     <string name="backup_import">Importa</string>
+    <string name="backup_import_summary">Ripristina profili e impostazioni da un file di backup. Scegli cosa importare prima che cambi qualcosa.</string>
+    <string name="backup_import_choose">Scegli file</string>
+    <string name="backup_import_title">Importa backup</string>
+    <string name="backup_import_no_profiles">Nessun profilo in questo file</string>
+    <string name="backup_import_no_host">Nessun host, non importato</string>
+    <string name="backup_import_illegal_host">Host non valido, non importato: %1$s</string>
+    <string name="backup_import_replaces">Sostituisce quelli salvati</string>
+    <string name="backup_import_also">Importa anche</string>
+    <string name="backup_import_passwords_on">Le password nel file sostituiscono quelle salvate; un profilo senza password mantiene quella salvata solo se punta ancora allo stesso ricevitore.</string>
+    <string name="backup_import_passwords_off">Un profilo mantiene la password salvata solo se punta ancora allo stesso ricevitore; i nuovi profili non ne hanno.</string>
+    <string name="backup_import_settings_summary">Prende le preferenze dell\'app dal file.</string>
+    <string name="backup_import_not_in_file">Non presente in questo file.</string>
     <string name="backup_profiles">Profili</string>
+    <string name="backup_profiles_selected">%1$d di %2$d</string>
+    <string name="backup_select_all">Seleziona tutto</string>
+    <string name="backup_select_none">Deseleziona tutto</string>
+    <string name="backup_also_include">Includi anche</string>
+    <string name="backup_include_passwords">Password dei ricevitori</string>
+    <string name="backup_passwords_excluded">Escluse. All\'importazione un profilo mantiene la password salvata solo se punta ancora allo stesso ricevitore; i nuovi profili non ne hanno.</string>
+    <string name="backup_passwords_included">Nel file. Chiunque lo abbia può accedere ai tuoi ricevitori.</string>
     <string name="backup_export_settings">Impostazioni app</string>
+    <string name="backup_export_settings_summary">Tutte le preferenze dell\'app</string>
+    <string name="backup_nothing_selected">Scegli un profilo o le impostazioni dell\'app da esportare.</string>
+    <string name="backup_passwords_confirm_title">Il backup contiene password</string>
+    <string name="backup_passwords_confirm">Questo file contiene le password dei ricevitori. Chiunque possa aprirlo può accedere al tuo ricevitore.</string>
     <string name="backup_export_successful">Esportazione riuscita</string>
     <string name="backup_import_successful">Importazione riuscita</string>
     <string name="backup_export_missing_permission">Concedi l\'autorizzazione di archiviazione per usare questa funzione!</string>
@@ -274,13 +448,190 @@
     <string name="backup_import_error">Importazione backup fallita!</string>
     <string name="tv">TV</string>
     <string name="radio">Radio</string>
-    <string name="live_movie">TV e Registrazioni</string>
+    <string name="live_movie">TV e registrazioni</string>
     <string name="begin_date">Data inizio</string>
     <string name="end_date">Data fine</string>
-    <string name="encoder_pass">Password encoder</string>
     <string name="encoder_user">Utente encoder</string>
-    <string name="dynamic_theme_colors_long">Usa i colori dinamici del tema.
-\nLa modifica riavvierà l\'app!</string>
+    <string name="encoder_pass">Password encoder</string>
+    <string name="dynamic_theme_colors_long">Usa i colori dinamici del tema.\nLa modifica RIAVVIERÀ l\'app!</string>
     <string name="dynamic_theme_colors">Colori tema dinamici</string>
     <string name="trust_all_certs">Tutti i certificati</string>
+    <string name="trust_all_certs_confirm_title">Considerare attendibili tutti i certificati?</string>
+    <string name="trust_all_certs_confirm">dreamDroid non verificherà il certificato HTTPS di questo profilo. Usalo solo per certificati autofirmati sul tuo ricevitore. Può essere pericoloso.</string>
+    <string name="setup_welcome">Benvenuto!</string>
+    <string name="setup_start">Inizia</string>
+    <string name="setup_back">Indietro</string>
+    <string name="setup_next">Avanti</string>
+    <string name="setup_check_connection">Controlla connessione</string>
+    <string name="setup_retry">Riprova</string>
+    <string name="setup_find_title">Trova il tuo ricevitore</string>
+    <string name="setup_find_body">dreamDroid cerca un ricevitore su questa rete. Puoi anche digitarne l\'indirizzo.</string>
+    <string name="setup_searching">Ricerca ricevitori…</string>
+    <string name="setup_none_found">Nessun ricevitore trovato su questa rete.</string>
+    <string name="setup_address">Indirizzo</string>
+    <string name="setup_lan_denied">L\'accesso alla rete locale è disattivato. dreamDroid non può raggiungere un ricevitore finché non lo consenti. Se non compare alcuna richiesta, consentilo per dreamDroid nelle impostazioni di Android.</string>
+    <string name="setup_lan_grant">Consenti accesso alla rete locale</string>
+    <string name="setup_connection_title">Connessione</string>
+    <string name="setup_connection_body">Usa HTTP sulla porta 80 a meno che la WebInterface sia HTTPS.</string>
+    <string name="setup_http">HTTP</string>
+    <string name="setup_https">HTTPS</string>
+    <string name="setup_sign_in_title">Accedi</string>
+    <string name="setup_sign_in_body">La maggior parte dei ricevitori usa root e dreambox. Disattiva l\'accesso se la WebInterface non chiede una password.</string>
+    <string name="setup_name_title">Nome</string>
+    <string name="setup_name_body">Questo nome appare nell\'elenco profili.</string>
+    <string name="setup_test_body">dreamDroid contatta il ricevitore prima di salvare.</string>
+    <string name="setup_connected">Il ricevitore ha risposto.</string>
+    <string name="setup_restore">Ripristina</string>
+    <string name="setup_restore_title">Ripristina un backup</string>
+    <string name="setup_restore_body">Prendi i profili da un file di backup. Nulla cambia prima del ripristino.</string>
+    <string name="setup_restore_failed">Impossibile ripristinare il backup.</string>
+    <string name="no_file_picker">Nessuna app su questo dispositivo fornisce un selettore di file.</string>
+    <string name="setup_restore_no_profiles">Questo backup non contiene profili.</string>
+    <string name="setup_restore_needs_profile">Seleziona almeno un profilo da ripristinare. Le sole impostazioni non lasciano alcun ricevitore a cui connettersi.</string>
+
+    <string name="bouquets">Bouquet</string>
+    <string name="manage_bouquets">Gestisci bouquet</string>
+    <string name="bouquets_visibility_summary">I bouquet nascosti sono esclusi da TV live, Guida e selettori canali. I nuovi bouquet compaiono automaticamente.</string>
+    <string name="show_all_bouquets">Mostra tutti i bouquet</string>
+    <string name="bouquet_shown">Visibile</string>
+    <string name="bouquet_hidden">Nascosto</string>
+    <string name="bouquets_all_shown">Tutti i bouquet sono di nuovo visibili.</string>
+    <string name="bouquets_save_failed">Impossibile salvare la visibilità dei bouquet.</string>
+    <string name="no_bouquets_on_receiver">Nessun bouquet su questo ricevitore.</string>
+    <string name="profile_not_found">Questo profilo non esiste più.</string>
+    <string name="bouquet_add">Aggiungi bouquet</string>
+    <string name="bouquet_rename">Rinomina bouquet</string>
+    <string name="bouquet_remove">Rimuovi bouquet</string>
+    <string name="bouquet_remove_confirm">Rimuovere il bouquet \"%1$s\" dal ricevitore?</string>
+    <string name="bouquet_name_empty">Inserisci un nome.</string>
+    <string name="bouquet_name_exists">Esiste già un bouquet con questo nome.</string>
+    <string name="bouquet_editor_not_installed">Per modificare i bouquet serve il plugin WebBouquetEditor per l\'interfaccia web del ricevitore (pacchetto enigma2-plugin-extensions-webbouqueteditor). Questo ricevitore non lo ha installato. Installalo sul ricevitore, poi tocca Ricarica.</string>
+    <string name="bouquet_backup_saved">Backup dei bouquet salvato sul ricevitore come /tmp/%1$s</string>
+    <string name="bouquet_backup_failed">Il ricevitore non è riuscito a salvare il backup dei bouquet. La modifica continua senza backup.</string>
+    <string name="bouquet_drag">Trascina per riordinare</string>
+    <string name="rename">Rinomina</string>
+    <string name="remove">Rimuovi</string>
+    <string name="move_up">Sposta su</string>
+    <string name="move_down">Sposta giù</string>
+    <string name="more_options">Altre opzioni</string>
+    <string name="bouquet_add_services">Aggiungi servizi</string>
+    <string name="bouquet_add_selected">Aggiungi (%1$d)</string>
+    <string name="bouquet_services_added">Aggiunti al bouquet: %1$d</string>
+    <string name="bouquet_service_present">Già nel bouquet</string>
+    <string name="bouquet_source_satellites">Satelliti</string>
+    <string name="bouquet_source_providers">Provider</string>
+    <string name="bouquet_source_all">Tutti i servizi</string>
+    <string name="bouquet_marker_add">Aggiungi marcatore</string>
+    <string name="bouquet_marker_insert_above">Inserisci marcatore sopra</string>
+    <string name="bouquet_entry_remove">Rimuovi voce</string>
+    <string name="bouquet_entry_remove_confirm">Rimuovere \"%1$s\" da questo bouquet?</string>
+    <string name="bouquet_entry_stream">Stream</string>
+    <string name="bouquet_entry_alternative">Gruppo di alternative. Modificalo sul ricevitore.</string>
+    <string name="autotimer">AutoTimer</string>
+    <string name="autotimer_not_installed">AutoTimer richiede il plugin AutoTimer sul ricevitore (pacchetto enigma2-plugin-extensions-autotimer). Questo ricevitore non lo ha installato. Installalo sul ricevitore, poi tocca Ricarica.</string>
+    <string name="autotimer_empty">Ancora nessun AutoTimer.</string>
+    <string name="autotimer_match">\u201C%1$s\u201D</string>
+    <string name="autotimer_all_channels">Tutti i canali</string>
+    <string name="autotimer_more_targets">%1$s +%2$d</string>
+    <string name="autotimer_paused">In pausa</string>
+    <string name="autotimer_unreadable">dreamDroid non riesce a leggere questo AutoTimer.</string>
+    <string name="autotimer_weekdays">Giorni feriali</string>
+    <string name="autotimer_weekend">Fine settimana</string>
+    <string name="autotimer_delete">Elimina AutoTimer</string>
+    <string name="autotimer_delete_confirm">Eliminare l\'AutoTimer \"%1$s\"? I timer già aggiunti restano.</string>
+    <string name="autotimer_changed">Gli AutoTimer sul ricevitore sono cambiati. L\'elenco li mostra nello stato attuale.</string>
+    <string name="autotimer_edit_changed">Questo AutoTimer è cambiato sul ricevitore dopo l\'apertura, quindi non è stato salvato nulla. Ricarica lo mostra nello stato attuale; le tue modifiche qui andranno perse.</string>
+    <string name="autotimer_edit_other_receiver">Ora è attivo un altro ricevitore. Questo AutoTimer appartiene al precedente; torna indietro per continuare.</string>
+    <string name="autotimer_edit_saved_unlisted">Il ricevitore non elenca ancora l\'AutoTimer salvato. Torna all\'elenco per vederlo.</string>
+    <string name="autotimer_date_reversed">«Termina prima del» deve essere dopo il primo giorno.</string>
+    <string name="autotimer_targets_skipped">I canali il cui riferimento contiene una virgola non possono essere usati in un AutoTimer e sono stati esclusi.</string>
+    <string name="autotimer_upcoming">Prossimi (%1$d)</string>
+    <string name="autotimer_skipped">Saltati (%1$d)</string>
+    <string name="autotimer_reason_shown">Motivo mostrato</string>
+    <string name="autotimer_reason_hidden">Motivo nascosto</string>
+    <string name="autotimer_no_matches">Al momento nessuna corrispondenza nell\'EPG.</string>
+    <string name="autotimer_no_epg">L\'EPG del ricevitore non ha dettagli per questo evento.</string>
+    <string name="autotimer_gone">Questo AutoTimer è cambiato sul ricevitore. Torna all\'elenco per vederlo nello stato attuale.</string>
+    <string name="autotimer_plugin_failed">AutoTimer non riuscito: %1$s</string>
+    <string name="autotimer_preview_disabled">Il ricevitore mostra l\'anteprima solo degli AutoTimer abilitati.</string>
+    <string name="autotimer_enable">Abilita</string>
+    <string name="autotimer_new">Nuovo AutoTimer</string>
+    <string name="autotimer_edit">Modifica AutoTimer</string>
+    <string name="autotimer_match_label">Cerca</string>
+    <string name="autotimer_match_empty">Inserisci cosa cercare.</string>
+    <string name="autotimer_name_label">Nome</string>
+    <string name="autotimer_name_hint">Se vuoto usa il testo cercato.</string>
+    <string name="autotimer_search_type">Corrispondenza</string>
+    <string name="autotimer_search_partial">Il titolo contiene</string>
+    <string name="autotimer_search_exact">Titolo esatto</string>
+    <string name="autotimer_search_description">La descrizione contiene</string>
+    <string name="autotimer_search_start">Il titolo inizia con</string>
+    <string name="autotimer_case_sensitive">Distingui maiuscole</string>
+    <string name="autotimer_targets">Canali</string>
+    <string name="autotimer_add_channels">Aggiungi canali</string>
+    <string name="autotimer_remove_target">Rimuovi %1$s</string>
+    <string name="autotimer_targets_locked">Il riferimento di un canale contiene una virgola, quindi dreamDroid non può modificare i canali di questo AutoTimer.</string>
+    <string name="autotimer_pick_bouquet">Intero bouquet</string>
+    <string name="autotimer_add_targets">Aggiungi (%1$d)</string>
+    <string name="autotimer_zap">Solo zap</string>
+    <string name="autotimer_when">Quando</string>
+    <string name="autotimer_time_window">Solo tra</string>
+    <string name="autotimer_from">Dalle</string>
+    <string name="autotimer_to">Alle</string>
+    <string name="autotimer_days">Giorni</string>
+    <string name="autotimer_date_window">Solo in un intervallo di date</string>
+    <string name="autotimer_date_after">Primo giorno</string>
+    <string name="autotimer_date_before">Termina prima del</string>
+    <string name="autotimer_extras">Usa anche %1$s. dreamDroid li mantiene invariati.</string>
+    <string name="autotimer_extra_counter">un contatore</string>
+    <string name="autotimer_extra_vps">VPS</string>
+    <string name="autotimer_extra_series">SeriesPlugin</string>
+    <string name="autotimer_extra_alternatives">alternative</string>
+    <string name="autotimer_extra_always_zap">zap prima della registrazione</string>
+    <string name="autotimer_filters">Filtri</string>
+    <string name="autotimer_filter_text">Testo</string>
+    <string name="autotimer_filter_kind">Dove</string>
+    <string name="autotimer_filter_add">Aggiungi filtro</string>
+    <string name="autotimer_filter_include_title">Solo se il titolo contiene</string>
+    <string name="autotimer_filter_include_short">Solo se la descrizione breve contiene</string>
+    <string name="autotimer_filter_include_description">Solo se la descrizione contiene</string>
+    <string name="autotimer_filter_exclude_title">Non se il titolo contiene</string>
+    <string name="autotimer_filter_exclude_short">Non se la descrizione breve contiene</string>
+    <string name="autotimer_filter_exclude_description">Non se la descrizione contiene</string>
+    <string name="autotimer_recording">Registrazione</string>
+    <string name="autotimer_offset">Margini propri</string>
+    <string name="autotimer_offset_before">Prima</string>
+    <string name="autotimer_offset_after">Dopo</string>
+    <string name="autotimer_minutes_suffix">min</string>
+    <string name="autotimer_max_duration">Durata massima</string>
+    <string name="autotimer_minutes_invalid">Inserisci un numero di minuti.</string>
+    <string name="autotimer_receiver_default">Predefinito del ricevitore</string>
+    <string name="autotimer_after_event">Dopo la registrazione</string>
+    <string name="autotimer_after_event_nothing">Non fare nulla</string>
+    <string name="autotimer_after_event_standby">Standby</string>
+    <string name="autotimer_after_event_deep_standby">Spegnimento</string>
+    <string name="autotimer_after_event_auto">Spegnimento automatico</string>
+    <string name="autotimer_after_event_several">Più regole per fascia oraria. dreamDroid le mantiene.</string>
+    <string name="autotimer_set_end_time">Imposta ora fine</string>
+    <string name="autotimer_duplicates">Salta ripetizioni</string>
+    <string name="autotimer_duplicates_off">No</string>
+    <string name="autotimer_duplicates_same_service">Sullo stesso canale</string>
+    <string name="autotimer_duplicates_any_service">Su qualsiasi canale</string>
+    <string name="autotimer_duplicates_any_recording">Su qualsiasi canale o registrazione</string>
+    <string name="autotimer_duplicates_compare">Confronta</string>
+    <string name="autotimer_compare_title">Titolo</string>
+    <string name="autotimer_compare_short">Titolo e descrizione breve</string>
+    <string name="autotimer_compare_all">Titolo e tutte le descrizioni</string>
+    <string name="autotimer_record_series">Registra serie</string>
+    <string name="autotimer_suggested_window">Solo tra %1$s e %2$s</string>
+    <string name="autotimer_run">Esegui ora</string>
+    <string name="autotimer_run_confirm">Cercare nell\'EPG tutti gli AutoTimer abilitati ora? Il ricevitore aggiunge timer per le nuove corrispondenze. Può richiedere alcuni minuti.</string>
+    <string name="autotimer_run_started">Il ricevitore sta cercando. I nuovi timer compaiono nell\'elenco timer al termine.</string>
+    <string-array name="vps_modes">
+        <item>No</item>
+        <item>Sì (modalità sicura)</item>
+        <item>Sì</item>
+    </string-array>
+    <string name="tv_minutes_left">%1$d min rimasti</string>
+    <string name="tv_now_playing">In onda</string>
 </resources>
