@@ -13,6 +13,7 @@
 * FIX: EPG verlor Zeit und Bouquet bei der Rückkehr in die App
 * FIX: Offline-Listen verloren oder unvollständig
 * FIX: Aufnahmen und Timer bei großen Ordnern oder erweiterter Sicherheit
+* FIX: Timer-Statusfarben
 
 ## 2.0.470
 * NEU: Sicherung im Einrichtungsassistenten wiederherstellen
