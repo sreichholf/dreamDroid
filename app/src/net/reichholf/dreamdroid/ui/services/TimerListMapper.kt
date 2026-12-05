@@ -33,7 +33,7 @@ fun timerListItemsFrom(resources: Resources, timers: List<Timer>): List<TimerLis
             end = timer.endReadable,
             action = action,
             state = state,
-            // Semantic Enigma2 state id; TimerListScreen maps 0-4 from ColorScheme.
+            // 0 waiting, 1 prepared, 2 running, 3 ended, 4 disabled.
             stateColor = stateId,
             enabled = timer.disabled != "1"
         )

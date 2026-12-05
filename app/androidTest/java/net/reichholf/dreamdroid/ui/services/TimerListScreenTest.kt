@@ -2,7 +2,7 @@ package net.reichholf.dreamdroid.ui.services
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.ui.graphics.asAndroidBitmap
-import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assert
@@ -14,6 +14,7 @@ import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.unit.dp
 import androidx.preference.PreferenceManager
 import androidx.test.platform.app.InstrumentationRegistry
@@ -96,7 +97,8 @@ class TimerListScreenTest {
         var stateColor = 0
         composeRule.setContent {
             DreamDroidTheme {
-                stateColor = MaterialTheme.colorScheme.tertiary.toArgb()
+                val dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
+                stateColor = timerStateMarkerArgb(0, dark)
                 TimerListScreen(
                     items = listOf(
                         TimerListItem(
@@ -123,6 +125,47 @@ class TimerListScreenTest {
             val pastBar = tile.getPixel(barWidth * 3, y)
             assertTrue("bar missing at y=$y", rgbDistance(inBar, stateColor) < 40)
             assertTrue("bar too wide at y=$y", rgbDistance(pastBar, stateColor) >= 40)
+        }
+    }
+
+    @Test
+    fun eachTimerStatePaintsItsOwnMarker() {
+        var dark = false
+        composeRule.setContent {
+            DreamDroidTheme {
+                dark = MaterialTheme.colorScheme.background.luminance() < 0.5f
+                TimerListScreen(
+                    items = (0..4).map { stateId ->
+                        TimerListItem(
+                            index = stateId,
+                            name = "State $stateId",
+                            serviceName = "ARD",
+                            begin = "20:00",
+                            end = "20:15",
+                            action = "Record",
+                            state = "State $stateId",
+                            stateColor = stateId
+                        )
+                    },
+                    onItemClick = {}
+                )
+            }
+        }
+        val barWidth = with(composeRule.density) { 4.dp.roundToPx() }
+        val sampled = (0..4).map { stateId ->
+            val node = composeRule.onNode(hasText("State $stateId") and hasClickAction())
+            node.performScrollTo()
+            val tile = node.captureToImage().asAndroidBitmap()
+            tile.getPixel(barWidth / 2, tile.height / 2)
+        }
+        sampled.forEachIndexed { stateId, pixel ->
+            val expected = timerStateMarkerArgb(stateId, dark)
+            assertTrue(
+                "state $stateId bar=#${pixel.toUInt().toString(
+                    16
+                )} expected=#${expected.toUInt().toString(16)}",
+                rgbDistance(pixel, expected) < 40
+            )
         }
     }
 

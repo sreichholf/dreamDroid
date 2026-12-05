@@ -13,6 +13,7 @@
 * FIX: EPG lost time and bouquet when returning to the app
 * FIX: Offline lists lost or incomplete
 * FIX: Recordings and timers with large folders or extended security
+* FIX: Timer state colors
 
 ## 2.0.470
 * NEW: Restore a backup in the setup assistant
